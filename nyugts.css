@@ -213,7 +213,7 @@ h3 {
   border-radius: 20px;
   width: 1200px;
   height: 240px;
-  background-color: #298365; /* A shade of green similar to the image */
+  background-color: #298365; 
   color: white;
   display: flex;
   align-items: center;
@@ -300,8 +300,7 @@ h4{
     width: 220px;
     height: 150px;
     border-radius: 20px;
-    display: grid
-;
+    display: grid ;
 }
 
 h5 {
@@ -326,7 +325,7 @@ h5 {
     align-items: center;
     border-radius: 10px;
     height: 228px;
-    width: 560px;
+    width: 540px;
 }
 
 .text-2{
@@ -335,11 +334,78 @@ h5 {
 }
 .family{
     font-size: 19px;
-    gap: 15px;
-    margin-bottom: 2px;
+    font-weight: bold;
 }
 
-.dog{
-    width: 167px;
-    margin-top: -10px;
+.family_21{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.The-specialties{
+    margin-top: 80px;
+}
+
+.vpros {
+    font-size: 32px;
+    width: 295px;
+    height: 88px;
+    color: #000;
+    font-weight: bold;
+}
+.callback-form .nomer {
+    padding: 15px 20px;
+    background-color: white;
+    color: #2E8B57;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    width: 150px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.contact-section23{
+  border-radius: 20px;
+  width: 1200px;
+  height: 240px;
+  background-color: #c9c9c952; 
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+  padding-bottom: 0px;
+  padding-top: 0px;
+  margin-top: 80px;
+}
+.terms-blek{
+    color: #7c7c7c;
+    width: 293px;
+    font-size: 12px;
+}
+.nomer-blek  {
+    padding: 15px 20px;
+    background-color: white;
+    color: #2E8B57;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    width: 170px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-blek {
+    padding: 15px 30px;
+    border: 2px solid #298365;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 18px;
+    margin-right: 10px;
+    width: 200px;
+    background-color: #298365;
 }
